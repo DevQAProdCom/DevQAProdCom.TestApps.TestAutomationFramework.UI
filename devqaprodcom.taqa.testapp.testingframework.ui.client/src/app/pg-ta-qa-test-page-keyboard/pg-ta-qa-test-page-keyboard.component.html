@@ -1,0 +1,69 @@
+<!-- your-component.component.html -->
+
+<div id="Key Down Event Interceptor" tabindex="0" (mouseclick)="keyDownEventInterceptor_onMouseClick()" (keyup)="keyDownEventInterceptor_onKeyUp($event)" (keydown)="keyDownEventInterceptor_onKeyDown($event)" style="background: plum; width: 300px; height: 300px">
+  Key Down Event Interceptor
+  <br />Click here and press a key
+</div>
+
+<div>
+  Key Down Code: <input type="text" id="Key Down Code" value="{{ keyDownCode }}">
+</div>
+<div>
+  Key Down Value:<input type="text" id="Key Down Value" value="{{ keyDownValue }}" />
+</div>
+
+<div id="Key Up Event Interceptor" tabindex="0" (mouseclick)="keyUpEventInterceptor_onMouseClick()" (keydown)="keyUpEventInterceptor_onKeyDown($event)" (keyup)="keyUpEventInterceptor_onKeyUp($event)" style="background: greenyellow; width: 300px; height: 300px">
+  Key Up Event Interceptor
+  <br />Click here and press a key
+</div>
+
+<div>
+  Key Up Code: <input type="text" id="Key Up Code" value="{{ keyUpCode }}" />
+</div>
+<div>
+  Key Up Value:<input type="text" id="Key Up Value" value="{{ keyUpValue }}" />
+</div>
+
+
+<div id="Key DownUp Event Interceptor" tabindex="0" (mouseclick)="keyDownUpEventInterceptor_onMouseClick()" (keydown)="keyDownUpEventInterceptor_onKeyDown($event)" (keyup)="keyDownUpEventInterceptor_onKeyUp($event)" style="background: yellow; width: 300px; height: 300px">
+  Key DownUp Event Interceptor
+  <br />Click here and press a key
+</div>
+<div>
+  Key DownUp Code: <input type="text" id="Key DownUp Code" value="{{ keyDownUpCode }}" />
+</div>
+<div>
+  Key DownUp Value:<input type="text" id="Key DownUp Value" value="{{ keyDownUpValue }}" />
+</div>
+
+<div id="Key Press Event Interceptor" tabindex="0" (mouseclick)="keyPressEventInterceptor_onMouseClick()" (keyup)="keyPressEventInterceptor_onKeyUp($event)" (keydown)="keyPressEventInterceptor_onKeyDown($event)" style="background: gold; width: 300px; height: 300px">
+  Key Press Event Interceptor
+  <br />Click here and press a key
+</div>
+
+
+<div>
+  Key Down Code: <input type="text" id="Key Press Event Interceptor Key Down Code" value="{{ keyPressEventInterceptorkeyDownCode }}" />
+</div>
+<div>
+  Key Down Value:<input type="text" id="Key Press Event Interceptor Key Down Value" value="{{ keyPressEventInterceptorkeyDownValue }}" />
+</div>
+
+<div>
+  Key Up Code: <input type="text" id="Key Press Event Interceptor Key Up Code" value="{{ keyPressEventInterceptorkeyUpCode }}" />
+</div>
+<div>
+  Key Up Value:<input type="text" id="Key Press Event Interceptor Key Up Value" value="{{ keyPressEventInterceptorkeyUpValue }}" />
+</div>
+
+
+<input id="Input TextBox" type="text" />
+<input id="Copy TextBox" type="text" value="CopyPasteValue" />
+<input id="Paste TextBox" type="text" />
+
+
+
+<!--<div id="Send Keys Event Interceptor" tabindex="0" (mouseclick)="onMouseClick_SendKeysEventInterceptor()" (keydown)="onKeyDown_SendKeysEventInterceptor($event)" style="background: oldlace; width: 100px; height: 100px">
+  SendKeys Event Interceptor
+  <br />Click here and press a key
+</div>-->

@@ -1,0 +1,198 @@
+
+<div id="Mouse Move By Offset Outer Div" style="width: 31px; height: 31px; background-color: blue; position: fixed; top: 0px; left: 0px;">
+  <div id="Mouse Move By Offset Inner Div" style="width: 10px; height: 10px; background-color: rgba(255,215,0,1); padding: 0 0 0 0; margin: 0 21px; " (mouseenter)="onMouseEnterDiv($event)" (mouseleave)="onMouseLeaveDiv($event)"></div>
+</div>
+
+<h1>Hello, world! Welcome to the TestPage 2</h1>
+
+<div id="Element for Page Mouse Move" (mouseenter)="onElementForPageMouseMove_MouseEnter($event)" style="margin: 50px 300px; position: absolute">Element for Page Mouse Move - Content Before Mouse Move</div>
+
+<div class="div">
+  SomeDivFree
+</div>
+
+<button id="RefreshButton" (click)="RefreshTable()">RefreshTable</button>
+<br />
+<br />
+<table>
+  <thead>
+    <tr>
+      <th>Row_1 Cell_1 Header_1</th>
+      <th>Row_1 Cell_2 Header_2</th>
+      <div>SomeAnotherElementWithinRow</div>
+    </tr>
+    <tr>
+      <th>Row_2 Cell_1 SubHeader_1</th>
+      <th>Row_2 Cell_2 SubHeader_2</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+
+
+<br />
+
+<table id='Table2'>
+  <thead>
+    <tr>
+      <th>Table2 | Row_1 Cell_1 Header_1</th>
+      <th>Table2 | Row_1 Cell_2 Header_2</th>
+    </tr>
+    <tr>
+      <th>Table2 | Row_2 Cell_1 SubHeader_1</th>
+      <th>Table2 | Row_2 Cell_2 SubHeader_2</th>
+    </tr>
+  </thead>
+</table>
+
+<br />
+<table id='Table3'>
+  <thead>
+    <tr>
+      <th>Table3 | Row_1 Cell_1 Header_1</th>
+      <th>Table3 | Row_1 Cell_2 Header_2</th>
+    </tr>
+    <tr>
+      <th>Table3 | Row_2 Cell_1 SubHeader_1</th>
+      <th>
+        Table3 | Row_2 Cell_2 SubHeader_2
+        <ul>
+          <li>List | Text 1</li>
+          <li>List | Text 2</li>
+        </ul>
+      </th>
+    </tr>
+  </thead>
+</table>
+<br />
+
+
+
+
+
+<ul>
+  <li name="test-list-item-1">
+    <div name="div-1">
+      <button name="button-1">TestListItem[0].Div.Button</button>
+    </div>
+  </li>
+  <li name="test-list-item-1">
+    <div name="div-1">
+      <button name="button-1">TestListItem[1].Div.Button</button>
+    </div>
+  </li>
+</ul>
+
+
+
+
+
+
+
+<!--<ul>
+  <li>List Text 1</li>
+  <li>List Text 2</li>
+</ul>-->
+
+<button id="AddTableButton" (click)="AddTable()">Add Table Button</button>
+<button id="DeleteTableButton" (click)="RemoveTable()">Delete Table Button</button>
+
+<br />
+<button id="AddCellButton" (click)="AddCell()">Add Cell</button>
+<button id="DeleteCellButton" (click)="RemoveCell()">Delete Cell</button>
+
+<br />
+<br />
+
+<ng-container #dynamicComponentContainer></ng-container>
+
+<br />
+<br />
+<button id="Invisible Button Hidden HTML Attribute" hidden>Invisible Button Hidden HTML Attribute</button>
+<button id="Invisible Button CSS Display None" style="display: none">Invisible Button  CSS Display None</button>
+<button id="Invisible Button CSS Visibility Hidden" style="visibility: hidden">Invisible Button CSS Visibility Hidden</button>
+<button id="Visible Button" style="width: 350px; height: 50px; position: fixed; top: 150px; left: 15px; background-color: rgba(154,205,50,1)">Visible Button</button>
+<button id="Disabled Button" disabled="true">Disabled Button</button>
+
+<textarea id="Text Area">Before Text</textarea>
+<br />
+<br />
+
+<input id="InputTextBox" type="text" name="input" value="Before Text">
+<button id="Mouse Click/DoubleClick Button" (click)="onMouseClick($event)" (dblclick)="onMouseDoubleClick($event)">Button Name Before Mouse Click/DoubleClick</button>
+<button id="Mouse Hover Button" (mouseenter)="onMouseEnter($event)">Button Name Before Mouse Hover</button>
+<button id="Mouse Down Button" (mousedown)="onMouseDown($event)">Button Name Before Mouse Down</button>
+<button id="Mouse Up Button" (mousedown)="onMouseUp($event)">Button Name Before Mouse Up</button>
+<button id="Mouse Context/Right Click Button" (contextmenu)="onMouseContextRightClick($event)">Button Name Before Mouse Context/Right Click</button>
+
+<button id="Download File Button" (click)="downloadFile($event)">Download File</button>
+<a #downloadLink style="display: none;"></a>
+<!--<button id="Button for Scroll" (click)="onScrolledElementMouseClick($event)" style="position: fixed; top: 5000px; left: 5000px">Button For Scroll</button>-->
+
+
+
+
+<form id="Form" style="background-color: rgba(154,205,50,1); width: 350px; height: 50px ">
+  <label>Form Component as UiElement Container Type</label>
+</form>
+
+
+<cdk-virtual-scroll-viewport itemSize="1" style="width: 500px; height: 500px; background-color: blueviolet">
+  <button id="Button for Scroll" style="margin: 2500px 2500px;">Button for Scroll</button>
+</cdk-virtual-scroll-viewport>
+
+
+<button id="use-id-equals">Use.IdEquals</button>
+<button id="use-id-contains-value">Use.IdContains</button>
+
+<button name="use-name-equals">Use.NameEquals</button>
+<button name="use-name-contains-value">Use.NameContains</button>
+
+<button class="use-class-name-equals">Use.ClassNameEquals</button>
+<button class="use-class-name-contains-value">Use.ClassNameContains</button>
+
+<button class="use-css-selector">Use.CssSelector</button>
+
+<a>Use.LinkTextEquals</a>
+<a>Use.LinkTextContainsValue</a>
+
+<button xpath="use-xpath">Use.XPath</button>
+<h6>Use.TagName</h6>
+
+<button>Use.TextEquals</button>
+<button>Use.TextContains - Value</button>
+
+<label>Use.LabelEquals</label>
+<label>Use.LabelContains - Value<input type="password" /></label>
+
+<button placeholder="use-placeholder-equals">Use.PlaceholderEquals</button>
+<button placeholder="use-placeholder-contains-value">Use.PlaceholderContains</button>
+
+<button alt="use-alt-text-equals">Use.AltTextEquals</button>
+<button alt="use-alt-text-contains-value">Use.AltTextContains</button>
+
+<button title="use-title-equals">Use.TitleEquals</button>
+<button title="use-title-contains-value">Use.TitleContains</button>
+
+<button data-testid="use-data-testid-equals">Use.DataTestIdEquals</button>
+<button data-testid="use-data-testid-contains-value">Use.DataTestIdContains</button>
+
+<button attribute-for-custom-find-option-search-method="attribute-for-custom-find-option-search-method-value">Use.CustomFindOptionSearchMethod</button>
+
+<!--<iframe id="frame-top-level0-id" name="frame-top-level0-name" srcdoc="<app-pg-ta-qa-test-page-frame-top-level></app-pg-ta-qa-test-page-frame-top-level>" width="1000" height="1000" style="background: aqua">
+</iframe>-->
+
+
+<iframe id="frame-top-level0-id" name="frame-top-level0-name" src="assets/frame-top-level0.html" width="500px" height="300px" style="background: aqua"></iframe>
+<button id="button-not-in-frame">Button Not In Frame</button>
+
+
+
+
+
+<!--<iframe id="frame-inside-frame-level1-id" name="frame-inside-frame-level1-name">
+    <button id="frame-inside-frame-level1-button">Frame Inside Frame Level 1 Button</button>
+  </iframe>-->
+<!--<iframe id="frame-top-level0-id" name="frame-top-level0-name" srcdoc="<button id='frame-top-level0-button'>Frame Top Level 0 Button</button>" width="100" height="100" style="background: aqua">-->
+<!--<button id="Button for Scroll" style="height: 1000px; width: 1000px;top: 250px; left: 250px">Button for Scroll</button>-->

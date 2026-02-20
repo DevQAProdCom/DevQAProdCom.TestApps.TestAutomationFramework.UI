@@ -1,0 +1,51 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Provide sufficient contrast against white background */
+a {
+  color: #0366d6;
+}
+
+code {
+  color: #e01a76;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+
+
+
+.flexible-table {
+  display: flex;
+  flex-wrap: wrap; /* Wrap items to the next row */
+  gap: 10px; /* Optional: spacing between cells */
+  width: 100%; /* Ensure the table spans the container */
+}
+
+.cell {
+  flex: 0 0 calc(100% / 3); /* Each cell takes 1/4th of the row width */
+  box-sizing: border-box; /* Include padding and border in width calculation */
+  border: 1px solid #ccc; /* Optional: border for each cell */
+  padding: 10px; /* Optional: padding inside each cell */
+  text-align: center; /* Center content */
+  background-color: #f9f9f9; /* Optional: background color */
+}
+
+.row-header {
+  border-bottom: 1px solid #ccc; /* Adds a border between rows */
+}
+
+.cell-header {
+  text-transform: uppercase;
+  font-weight: bold;
+  background-color: #e9ecef; /* Optional: different background for header */
+}
+
+/* Style for frame element with search-uielements class */
+iframe.search-uiElements {
+  border: 5px solid yellow !important; /* Add a border with primary color */
+  background-color: greenyellow; /* Optional: light background color */
+}

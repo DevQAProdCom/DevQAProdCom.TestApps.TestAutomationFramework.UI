@@ -1,0 +1,6 @@
+@DevQAProdCom.TestApps.TestAutomationFramework.UI.Server_HostAddress = http://localhost:5197
+
+GET {{DevQAProdCom.TestApps.TestAutomationFramework.UI.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

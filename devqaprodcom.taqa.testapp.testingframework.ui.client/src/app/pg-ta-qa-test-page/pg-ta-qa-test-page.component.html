@@ -1,0 +1,87 @@
+<h1>Hello, world! Welcome to the TestPage</h1>
+
+
+<div class="div">
+  SomeDivFree
+</div>
+
+
+<div id="divId">
+  <button id="lg">
+    Inside Button
+  </button>
+</div>
+
+<button>
+  Outside Button
+</button>
+
+
+
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Row_1 Cell_1 Header_1</th>
+      <th>Row_1 Cell_2 Header_2</th>
+      <div>SomeAnotherElementWithinRow</div>
+    </tr>
+    <tr>
+      <th>Row_2 Cell_1 Value_1</th>
+      <th>Row_2 Cell_2 Value_2</th>
+    </tr>
+  </thead>
+
+  <tbody>
+  </tbody>
+
+</table>
+
+
+<br />
+<br />
+<br />
+<div #paragraph>
+  <p id="1st-Paragraph">This is the first paragraph.</p>
+  <p id="Refreshed Paragraph">This is the refreshed paragraph.</p>
+</div>
+
+<div #RefreshedElementDivContainer>
+  <button id="DeleteRefreshedParagraphButton" (click)="DeleteRefreshedParagraph()">
+    Delete Refreshed Paragraph
+  </button>
+
+  <button id="AddRefreshedParagraphButton" (click)="AddRefreshedParagraph()">
+    Add Refreshed Paragraph
+  </button>
+</div>
+
+
+
+<div>
+  <button id="waitToExistInDomButton" *ngIf="existsInTheDom">
+    Wait To Exist In DOM Button (Appears in DOM after 5 Seconds)
+  </button>
+</div>
+
+<div>
+  <button id="waitToNotExistInDomButton">
+    Wait To Not Exist In DOM Button (Disappears from DOM after 5 Seconds)
+  </button>
+</div>
+
+<div>
+  <button id="presentInDomButNotVisibleButton" style="visibility: hidden">
+    Present In Dom But Not Visible Button (Becomes visible after 5 Seconds)
+  </button>
+</div>
+
+<div>
+  <button id="presentInDomWaitToBecomeNotVisibleButton">
+    Present In Dom Wait To Become Not Visible Button (Disappears after 5 Seconds)
+  </button>
+</div>
+
+
+<a id="GoogleLink" href="https://www.google.com">Google Link</a>
